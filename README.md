@@ -1,2 +1,4 @@
 # Nordic-florishboard
-an icy cold florishboard theme
+An icy cold florishboard theme inspired by the nord palette.
+
+![Preview image](assets/preview.png) 
